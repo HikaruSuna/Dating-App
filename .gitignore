@@ -1,0 +1,7 @@
+/matching-app-backend
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+bin/
