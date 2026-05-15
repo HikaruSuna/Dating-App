@@ -1,0 +1,25 @@
+# ビルドされた実行ファイル（Goのプログラムをコンパイルした結果）
+/matching-app-backend
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+bin/
+
+# 環境変数ファイル（今後パスワードなどを隠すために使います）
+.env
+.env.*
+!.env.example # exampleはGitに残してOK
+
+# OSの隠しファイル（特にMacを使っているなら必須です）
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# エディタの設定ファイル
+.vscode/
+.idea/
+
+# テストカバレッジなどの出力ファイル
+*.out
